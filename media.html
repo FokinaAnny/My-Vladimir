@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Достопримечательности Владимира</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+</head>
+<body>
+    <header class="header" id="main">
+        <nav class="menu">
+            <div class="container">
+                <div class="menu-container">
+                    <a href="index.html" class="site-logo">
+                        <img src="images/logo.png" alt="Логотип Владимир">
+                    </a>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="menu-list" id="menu-list">
+                        <li><a class="menu-item" href="index.html">Главная</a></li>
+                        <li><a class="menu-item" href="index.html#chronology">История города</a></li>
+                        <li><a class="menu-item" href="nasledie.html">Наследие</a></li>
+                        <li><a class="menu-item" href="media.html">Достопримечательности</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="page-header-section">
+            <div class="container">
+                <h1>Достопримечательности Владимира</h1>
+                <p>Видео и аудио материалы </p>
+                <div class="header-actions">
+                    <a class="btn-primary" href="index.html">На главную</a>
+                    <a class="btn-primary" href="#feedback">Обратная связь</a>
+                </div>
+            </div>
+        </section>
+        <section class="media-section">
+            <div class="container">
+                <h2>Медиа материалы</h2>               
+                <article class="video-content">
+                    <h3>Видео 3D Модели Золотых ворот</h3>
+                    <figure>
+                        <video controls>
+                            <source src="0001-0360.mp4">
+                        </video>
+                    </figure>
+                </article>               
+                <article class="audio-content">
+                    <h3>Колокольня церкви князя Владимира г. Владимира</h3>
+                    <figure>
+                        <figcaption>Благовест, трезвон, праздничный звон</figcaption>
+                        <audio controls>
+                            <source src="04_Blagovest_Trezvon_Prazdnichnyj_Zvon.mp3" type="audio/mp3">
+                        </audio>
+                    </figure>
+                </article>
+                <article class="gallery-content">
+                    <h3>Главные достопримечательности Владимира</h3>
+                    <div class="image-gallery">
+                        <figure>
+                            <a href="images/3Dмодель.png" class="gallery-link">
+                                <img src="images/3Dмодель.png" alt="3D Модель Золотых ворот">
+                            </a>
+                            <figcaption>3D Модель Золотых ворот</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="images/Дмитриевский собор.webp" class="gallery-link">
+                                <img src="images/Дмитриевский собор.webp" alt="Дмитриевский собор">
+                            </a>
+                            <figcaption>Дмитриевский собор</figcaption>
+                        </figure>
+                        <figure>
+                            <a href="images/Успенский_Собор_1.jpg" class="gallery-link">
+                                <img src="images/Успенский_Собор_1.jpg" alt="Успенский собор">
+                            </a>
+                            <figcaption>Успенский собор</figcaption>
+                        </figure>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" id="feedback">
+        <div class="container">
+            <div class="footer-content">                
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <address>
+                        <a href="mailto:info@vladimir.ru">Email: info@vladimir.ru</a>
+                    </address>
+                    <p>Фокина Анна Александровна</p>
+                    <p>26-ИСТ-1-2</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Обратная связь</h3>
+                    <form class="feedback-form">
+                        <div class="form-group">
+                            <input type="text" required placeholder="Ваше имя">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" required placeholder="Ваша фамилия">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" required placeholder="Ваш email">
+                        </div>                        
+                        <button type="submit" class="btn-submit">Отправить</button>
+                    </form>
+                </div>                
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="index.html#chronology">История города</a></li>
+                        <li><a href="nasledie.html">Наследие</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Окно для полноэкранного просмотра -->
+<div id="lightbox" class="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <img id="lightbox-img" src="" alt="Увеличенное изображение">
+</div>
+<script src="script.js"></script>                  
+</body>
+</html>

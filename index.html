@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой Владимир - Мой рай</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+</head>
+<body>
+    <header class="header" id="main">
+        <nav class="menu">
+            <div class="container">
+                <div class="menu-container">
+                    <a href="#main" class="site-logo">
+                        <img src="images/logo.png" alt="Логотип Владимир">
+                    </a>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="menu-list" id="menu-list">
+                        <li><a class="menu-item" href="#main">Главная</a></li>
+                        <li><a class="menu-item" href="nasledie.html">Наследие</a></li>
+                        <li><a class="menu-item" href="media.html">Достопримечательности</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="page-header-section">
+            <div class="container">
+                <h1>Мой Владимир - Мой Рай</h1>
+                <p>Владимир — древняя столица Северо-Восточной Руси, город-музей под открытым небом и жемчужина Золотого кольца России</p>
+                <div class="header-actions">
+                    <a class="btn-primary" href="#biography">Узнать больше</a>
+                    <a class="btn-primary" href="#chronology">История города</a>
+                    <a class="btn-primary" href="#weather-section">Узнать погоду</a>
+                    <a class="btn-primary" href="#feedback">Обратная связь</a>
+                </div>
+            </div>
+        </section>
+        
+        <section class="biography-section" id="biography">
+            <div class="container">
+                <div class="biography-content">
+                    <figure class="portrait">
+                        <img src="images/герб.png">
+                        <figcaption>Герб города Владимира</figcaption>
+                    </figure>
+                    <aside class="quick-info">
+                        <h2>Краткая информация</h2>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <strong>Год основания</strong>
+                                <span>1108 год</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Кем основан</strong>
+                                <span>Владимир Мономах</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Деятельность</strong>
+                                <span> Древняя столица Руси центр "Золотого кольца"</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Население</strong>
+                                <span>~350 000 человек</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Главный символ</strong>
+                                <span>Золотые ворота (объект ЮНЕСКО)</span>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="chronology-section" id="chronology">
+            <div class="container">
+                <h2>История Владимира — путь от древней крепости до великокняжеской столицы.</h2>
+                <ol class="timeline">
+                    <li>
+                        <span class="date">1108 год</span>
+                        <p>Основание города Владимиром Мономахом.	Появление крепости для защиты Ростово-Суздальского княжества</p>
+                    </li>
+                    <li>
+                        <span class="date">1157 год</span>
+                        <p>Андрей Боголюбский делает Владимир столицей.	Начало «золотого века» города, масштабное строительство</p>
+                    </li>
+                    <li>
+                        <span class="date">1238 год</span>
+                        <p>Нашествие хана Батыя.	Разорение города, упадок как столицы, но сохранение статуса религиозного центра.</p>
+                    </li>
+                    <li>
+                        <span class="date">1299 год</span>
+                        <p>Перенос кафедры митрополита.	Владимир становится главным религиозным центром всей Руси.</p>
+                    </li>
+                    <li>
+                        <span class="date">XIX–XX века</span>
+                        <p>Развитие промышленности и железной дороги.	Превращение из купеческого города в крупный административный центр.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+        <section class="weather-section" id="weather-section">
+            <div class="container">
+                <h2>Погода во Владимире</h2>
+                <button id="weather-btn" class="btn-primary" style="display: block; margin: 0 auto 20px;">
+                    Узнать погоду
+                </button>
+                <div id="weather-block" class="weather-block">
+                    <p>Загрузка...</p>
+                </div>
+            </div>
+        </section>
+            
+    </main>
+    
+    <footer class="footer" id="feedback">
+        <div class="container">
+            <div class="footer-content">                
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <address>
+                        <a href="mailto:info@vladimir.ru">Email: info@vladimir.ru</a>
+                    </address>
+                    <p>Фокина Анна Александровна</p>
+                    <p>26-ИСТ-1-2</p>
+                </div>                
+                <div class="footer-section">
+                    <h3>Обратная связь</h3>
+                    <form class="feedback-form">
+                        <div class="form-group">
+                            <input type="text" required placeholder="Ваше имя">
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" required placeholder="Ваша фамилия">
+                        </div>                       
+                        <div class="form-group">
+                            <input type="email" required placeholder="Ваш email">
+                        </div>                       
+                        <button type="submit" class="btn-submit">Отправить</button>
+                    </form>
+                </div>
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="#main">Главная</a></li>
+                        <li><a href="#chronology">История города</a></li>
+                        <li><a href="nasledie.html">Наследие</a></li>
+                        <li><a href="media.html">Достопримечательности</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>                
+</body>
+</html>
