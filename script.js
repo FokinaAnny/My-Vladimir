@@ -1,6 +1,4 @@
-// ============================================
-// 1. МОБИЛЬНОЕ МЕНЮ (гамбургер)
-// ============================================
+
 const hamburger = document.getElementById('hamburger');
 const menuList = document.getElementById('menu-list');
 
@@ -10,7 +8,6 @@ if (hamburger && menuList) {
         menuList.classList.toggle('active');
     });
 
-    // Закрываем меню при клике на ссылку
     const menuLinks = menuList.querySelectorAll('.menu-item');
     menuLinks.forEach(function (link) {
         link.addEventListener('click', function () {
@@ -20,9 +17,6 @@ if (hamburger && menuList) {
     });
 }
 
-// ============================================
-// 2. ПЛАВНАЯ ПРОКРУТКА К ЯКОРЯМ
-// ============================================
 const anchorLinks = document.querySelectorAll('a[href^="#"]');
 
 anchorLinks.forEach(function (link) {
@@ -44,14 +38,11 @@ anchorLinks.forEach(function (link) {
     });
 });
 
-// ============================================
-// 3. ВАЛИДАЦИЯ ФОРМЫ ОБРАТНОЙ СВЯЗИ
-// ============================================
 const feedbackForms = document.querySelectorAll('.feedback-form');
 
 feedbackForms.forEach(function (form) {
     form.addEventListener('submit', function (event) {
-        event.preventDefault(); // не отправляем на сервер
+        event.preventDefault(); 
 
         const nameInput = form.querySelector('input[type="text"]');
         const emailInput = form.querySelector('input[type="email"]');
@@ -59,13 +50,12 @@ feedbackForms.forEach(function (form) {
         const name = nameInput ? nameInput.value.trim() : '';
         const email = emailInput ? emailInput.value.trim() : '';
 
-        // Простая проверка
+    
         if (name === '') {
             alert('Пожалуйста, введите имя.');
             return;
         }
 
-        // Проверка email через регулярное выражение
         const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (!emailPattern.test(email)) {
             alert('Пожалуйста, введите корректный email.');
@@ -77,11 +67,9 @@ feedbackForms.forEach(function (form) {
     });
 });
 
-// ============================================
-// 4. АНИМАЦИЯ ПОЯВЛЕНИЯ СЕКЦИЙ ПРИ СКРОЛЛЕ
-// ============================================
+
 if (typeof anime !== 'undefined') {
-    // Начальное состояние — элементы невидимы
+   
     const sectionsToAnimate = document.querySelectorAll(
         '.biography-section, .chronology-section, .reforms-section, .table-section, .media-section'
     );
@@ -91,7 +79,7 @@ if (typeof anime !== 'undefined') {
         section.style.transform = 'translateY(40px)';
     });
 
-    // Наблюдатель за появлением в области видимости
+   
     const observer = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
             if (entry.isIntersecting) {
@@ -111,28 +99,27 @@ if (typeof anime !== 'undefined') {
         observer.observe(section);
     });
 }
-// ============================================
-// 5. РАБОТА С API — ПОГОДА ВО ВЛАДИМИРЕ
-// ============================================
+
+
 const weatherBtn = document.getElementById('weather-btn');
 const weatherBlock = document.getElementById('weather-block');
-let isWeatherLoaded = false; // Флаг: загружали ли мы уже данные
+let isWeatherLoaded = false; 
 
 if (weatherBtn && weatherBlock) {
     weatherBtn.addEventListener('click', function () {
-        // Проверяем, есть ли сейчас класс show
+        
         const isOpen = weatherBlock.classList.contains('show');
 
         if (isOpen) {
-            // Если открыто — закрываем
+            
             weatherBlock.classList.remove('show');
             weatherBtn.textContent = 'Узнать погоду';
         } else {
-            // Если закрыто — открываем
+            
             weatherBlock.classList.add('show');
             weatherBtn.textContent = 'Скрыть погоду';
             
-            // Загружаем данные только 1 раз
+            
             if (!isWeatherLoaded) {
                 loadWeather();
             }
@@ -179,16 +166,10 @@ function loadWeather() {
             console.log('Ошибка API:', error);
         });
     }
-
-// ============================================
-// 6. ПОЛНОЭКРАННЫЙ ПРОСМОТР КАРТИНОК (ЛАЙТБОКС)
-// ============================================
 const galleryLinks = document.querySelectorAll('.gallery-link');
 const lightbox = document.getElementById('lightbox');
 const lightboxImg = document.getElementById('lightbox-img');
 const closeLightbox = document.querySelector('.close-lightbox');
-
-// Открываем картинку
 if (galleryLinks.length > 0 && lightbox) {
     galleryLinks.forEach(function(link) {
         link.addEventListener('click', function(event) {
@@ -199,22 +180,17 @@ if (galleryLinks.length > 0 && lightbox) {
         });
     });
 
-    // Закрываем по крестику
     if (closeLightbox) {
         closeLightbox.addEventListener('click', function() {
             lightbox.classList.remove('show-lightbox');
         });
     }
-
-    // Закрываем при клике на темный фон
     lightbox.addEventListener('click', function(event) {
-        // Если кликнули именно по фону, а не по картинке
+        
         if (event.target === lightbox) {
             lightbox.classList.remove('show-lightbox');
         }
     });
-
-    // ДОПОЛНИТЕЛЬНО: Закрываем при нажатии на клавишу Esc
     document.addEventListener('keydown', function(event) {
         if (event.key === 'Escape') {
             lightbox.classList.remove('show-lightbox');
